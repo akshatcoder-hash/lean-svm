@@ -8,3 +8,4 @@ import Examples.DutchAuction
 import Examples.BondingCurve
 import Examples.CompilerRegression
 import Examples.Foundation.TransferSol
+import Examples.Foundation.CheckingAccounts
